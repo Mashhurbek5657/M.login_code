@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.in {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+.wrappr {
+  height: 100vh;
+  padding: 40px;
+}
+.wrappr .taks {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: sans-serif;
+}
+.wrappr .tek {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 540px;
+}
+.wrappr .tun_kun {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+.wrappr .input {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 730px;
+  height: 69px;
+  border-radius: 15px;
+  background: #FEFEFE;
+  box-shadow: 0px 16px 30px -10px rgba(70, 96, 187, 0.2);
+}
+.wrappr .input button {
+  border-radius: 10px;
+  width: 106px;
+  height: 50px;
+  border: 0;
+  cursor: pointer;
+  color: #F6F8FF;
+  background: #0079FF;
+}
+.wrappr .input input {
+  padding: 20px;
+  width: 400px;
+  height: 69px;
+  border: 0px;
+  outline: none;
+}
+.wrappr .code {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+.wrappr .max {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.wrappr .max input::-moz-placeholder {
+  font-family: sans-serif;
+  font-size: 17px;
+  color: #4B6A9B;
+}
+.wrappr .max input::placeholder {
+  font-family: sans-serif;
+  font-size: 17px;
+  color: #4B6A9B;
+}
+.wrappr .gitasos {
+  display: flex;
+  gap: 10px;
+  padding: 30px;
+  width: 730px;
+  height: 419px;
+  border-radius: 15px;
+  background-color: #FEFEFE;
+  box-shadow: 0px 16px 30px -10px rgba(70, 96, 187, 0.2);
+}
+.wrappr .gitasos img {
+  width: 117px;
+  height: 117px;
+  border-radius: 50%;
+}
+.wrappr .gitasos .car {
+  display: flex;
+  gap: 150px;
+}
+.wrappr .gitasos .car h3 {
+  cursor: pointer;
+  margin-top: 10px;
+  color: #0079FF;
+}
+.wrappr .gitasos .bosh p {
+  margin-top: 30px;
+  font-size: 17px;
+  color: #4B6A9B;
+}
+.wrappr .gitasos .oon {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 45px;
+  width: 500px;
+  height: 90px;
+  opacity: 1;
+  border-radius: 10px;
+  background: #F6F8FF;
+}
+.wrappr .gitasos .oon p {
+  color: #4B6A9B;
+}
+.wrappr .gitasos .son {
+  margin-top: 40px;
+  display: flex;
+  gap: 100px;
+}
+.wrappr .gitasos .son .king .imgs2 {
+  width: 20px;
+  height: 20px;
+}
+.wrappr .gitasos .son .king div {
+  display: flex;
+  gap: 15px;
+}
+.wrappr .gitasos .son .king div p {
+  color: #4B6A9B;
+}
+.wrappr .gitasos .son .king div .p2 {
+  color: #0079FF;
+  cursor: pointer;
+}
+
+body {
+  background-color: white;
+  color: black;
+  transition: all 0.4s ease;
+}
+
+body.dark {
+  background-color: #121212;
+  color: white;
+}
+
+body.dark button {
+  color: white;
+}/*# sourceMappingURL=style.css.map */
