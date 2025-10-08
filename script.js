@@ -5,9 +5,9 @@ btn.addEventListener('click', () => {
   body.classList.toggle('dark');
 
   if (body.classList.contains('dark')) {
-    btn.textContent = 'TUN';
+    btn.textContent = 'LIGHT';
   } else {
-    btn.textContent = 'KUN';
+    btn.textContent = 'DARK';
   }
 });
 

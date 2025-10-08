@@ -11,7 +11,7 @@
 }
 
 .wrappr {
-    height: 100vh;  
+    height: 100vh;
     padding: 40px;
 
     .taks {
@@ -48,6 +48,8 @@
 
         button {
             border-radius: 10px;
+            font-family: sans-serif;
+            font-size: 18px;
             width: 106px;
             height: 50px;
             border: 0;
@@ -127,26 +129,36 @@
             opacity: 1;
             border-radius: 10px;
             background: #F6F8FF;
-            p{
+
+            p {
                 color: #4B6A9B;
             }
         }
-        .son{
+
+        .son {
             margin-top: 40px;
+            width: 500px;
+            height: 90px;
             display: flex;
             gap: 100px;
-            .king{
-                .imgs2{
+            justify-content: center;
+            align-items: center;
+
+            .king {
+                .imgs2 {
                     width: 20px;
                     height: 20px;
                 }
-                div{
+
+                div {
                     display: flex;
                     gap: 15px;
-                    p{
+
+                    p {
                         color: #4B6A9B;
                     }
-                    .p2{
+
+                    .p2 {
                         color: #0079FF;
                         cursor: pointer;
                     }
@@ -157,16 +169,30 @@
 }
 
 body {
-    background-color: white;
+    background: #F6F8FF;
     color: black;
     transition: all 0.4s ease;
-  }
+}
 
-  body.dark {
-    background-color: #121212;
+body.dark .wrappr {
+    background: #141D2F;
     color: white;
-  }
+    .input{
+        background: #1E2A47;
+        input{
+            background: #1E2A47;
+            color: white;
+        }
+    }
+    .gitasos{
+        background: #1E2A47;
+        .oon{
+            background: #141D2F;
+        }
+    }
+}
 
-  body.dark button {
+body.dark button .wrappr {
+    background-color: #141D2F;
     color: white;
-  }
+}

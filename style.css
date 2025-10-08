@@ -45,6 +45,8 @@
 }
 .wrappr .input button {
   border-radius: 10px;
+  font-family: sans-serif;
+  font-size: 18px;
   width: 106px;
   height: 50px;
   border: 0;
@@ -124,8 +126,12 @@
 }
 .wrappr .gitasos .son {
   margin-top: 40px;
+  width: 500px;
+  height: 90px;
   display: flex;
   gap: 100px;
+  justify-content: center;
+  align-items: center;
 }
 .wrappr .gitasos .son .king .imgs2 {
   width: 20px;
@@ -144,16 +150,30 @@
 }
 
 body {
-  background-color: white;
+  background: #F6F8FF;
   color: black;
   transition: all 0.4s ease;
 }
 
-body.dark {
-  background-color: #121212;
+body.dark .wrappr {
+  background: #141D2F;
   color: white;
 }
+body.dark .wrappr .input {
+  background: #1E2A47;
+}
+body.dark .wrappr .input input {
+  background: #1E2A47;
+  color: white;
+}
+body.dark .wrappr .gitasos {
+  background: #1E2A47;
+}
+body.dark .wrappr .gitasos .oon {
+  background: #141D2F;
+}
 
-body.dark button {
+body.dark button .wrappr {
+  background-color: #141D2F;
   color: white;
 }/*# sourceMappingURL=style.css.map */
